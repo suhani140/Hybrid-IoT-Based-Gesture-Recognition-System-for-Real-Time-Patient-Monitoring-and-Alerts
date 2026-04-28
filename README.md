@@ -1,0 +1,2 @@
+# Hybrid-IoT-Based-Gesture-Recognition-System-for-Real-Time-Patient-Monitoring-and-Alerts
+Paralysis and speech-impaired patients face serious difficulty in communicating their basic needs due to limited movement and inability to speak. Existing systems are limited, as they do not provide real-time communication or remote monitoring. This can lead to delays in response, especially in emergency situations.
